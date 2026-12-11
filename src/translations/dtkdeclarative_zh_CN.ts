@@ -1,0 +1,131 @@
+<?xml version="1.0" ?><!DOCTYPE TS><TS version="2.1" language="zh_CN">
+<context>
+    <name>AboutAction</name>
+    <message>
+        <location filename="../../qt6/src/qml/AboutAction.qml" line="9"/>
+        <source>About</source>
+        <translation>关于</translation>
+    </message>
+</context>
+<context>
+    <name>AboutDialog</name>
+    <message>
+        <location filename="../../qt6/src/qml/AboutDialog.qml" line="74"/>
+        <source>Version</source>
+        <translation>版本</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/AboutDialog.qml" line="88"/>
+        <source>Homepage</source>
+        <translation>主页</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/AboutDialog.qml" line="110"/>
+        <source>Description</source>
+        <translation>描述</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/AboutDialog.qml" line="125"/>
+        <source>Acknowledgements</source>
+        <translation>致谢</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/AboutDialog.qml" line="129"/>
+        <source>Sincerely appreciate the %1 used.</source>
+        <translation>致谢所使用的%1</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/AboutDialog.qml" line="129"/>
+        <source>open-source software</source>
+        <translation>开源软件</translation>
+    </message>
+</context>
+<context>
+    <name>HelpAction</name>
+    <message>
+        <location filename="../../qt6/src/qml/HelpAction.qml" line="10"/>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+</context>
+<context>
+    <name>LicenseDialog</name>
+    <message>
+        <location filename="../../qt6/src/qml/LicenseDialog.qml" line="16"/>
+        <source>open-source software</source>
+        <translation>开源软件</translation>
+    </message>
+</context>
+<context>
+    <name>QuitAction</name>
+    <message>
+        <location filename="../../qt6/src/qml/QuitAction.qml" line="9"/>
+        <source>Exit</source>
+        <translation>退出</translation>
+    </message>
+</context>
+<context>
+    <name>SearchEdit</name>
+    <message>
+        <location filename="../../qt6/src/qml/SearchEdit.qml" line="42"/>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+</context>
+<context>
+    <name>TextField</name>
+    <message>
+        <location filename="../../qt6/src/qml/TextField.qml" line="84"/>
+        <source>Copy</source>
+        <translation>复制</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/TextField.qml" line="91"/>
+        <source>Cut</source>
+        <translation>剪切</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/TextField.qml" line="98"/>
+        <source>Paste</source>
+        <translation>粘贴</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/TextField.qml" line="105"/>
+        <source>Select All</source>
+        <translation>全选</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/TextField.qml" line="112"/>
+        <source>Undo</source>
+        <translation>撤销</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/TextField.qml" line="119"/>
+        <source>Redo</source>
+        <translation>重做</translation>
+    </message>
+</context>
+<context>
+    <name>ThemeMenu</name>
+    <message>
+        <location filename="../../qt6/src/qml/ThemeMenu.qml" line="11"/>
+        <source>Theme</source>
+        <translation>主题</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/ThemeMenu.qml" line="23"/>
+        <source>Light Theme</source>
+        <translation>浅色</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/ThemeMenu.qml" line="29"/>
+        <source>Dark Theme</source>
+        <translation>深色</translation>
+    </message>
+    <message>
+        <location filename="../../qt6/src/qml/ThemeMenu.qml" line="35"/>
+        <source>System Theme</source>
+        <translation>跟随系统</translation>
+    </message>
+</context>
+</TS>
